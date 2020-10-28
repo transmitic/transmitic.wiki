@@ -34,6 +34,17 @@
 1. Click `Download selected` button
 1. Click `Downloads` tab to see download progress
 
+#### Warnings & Functionality Notes
+
+- *NEVER connect with users you do not trust*
+- _Warning: There is NO file hashing for verification, just file size comparison_
+- A file download is complete once your local copy has a file size that is equal or greater to the size from the remote user
+- If the remote user disconnects, your download will continue once they are online again
+- The current file name is saved locally then requested from the remote user once they are back online
+- If you start a download, then the remote user disconnects, then the remote shares a different file (but with the same name), your download will continue from that new file, and you'll have a corrupted file
+
+
+
 ### Sharing Files with Others
 
 _Warning: Users will see the full, absolute paths of files and folders you share_
