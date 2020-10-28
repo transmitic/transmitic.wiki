@@ -54,3 +54,9 @@
 1. Check `server_visibility` in `config.json`
 1. Click `My Sharing` tab
 1. Click `Start Sharing`
+
+### Terminal Output
+
+- Output will include useful errors if something isn't working
+- Output will include looping errors if remote users are not online, and can be ignored
+- Output will include debug information you can ignore
