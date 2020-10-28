@@ -21,7 +21,7 @@
 1. `config`: Update `shared_files` with your files and folders that you want to share, and who you want to share them with, using their `display_name`
 1. _Warning: ^ Users will see the full, absolute paths of files and folders you share_
 1. Start Transmitic `root\transmitic.exe`
-1. To download
+1. _Your sharing if off by default_
 
 ## How to Use
 
