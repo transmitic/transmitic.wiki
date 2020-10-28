@@ -1,3 +1,7 @@
+# Warnings
+
+The following sections contain `Warnings & Functionality Notes` parts. Please read these to understand the current limitations
+
 # How to Setup
 
 1. Extract release zip
