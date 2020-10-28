@@ -1,4 +1,4 @@
-# How to Use
+# How to Setup
 
 1. Extract release zip
 1. It is highly recommended to put Transmitic in its own folder
@@ -18,7 +18,25 @@
 1. `config`: Update `server_visibility` to `local` if you only want to use Transmitic on your local network, or `internet` if you want to expose it to the world
 1. Get public id files from other users and copy them into `root\transmitic_config\users_public_ids`
 1. `config`: Update the `trusted_users_public_ids` dictionaries for each user
-1. `config`: Update `shared_files` your files and folders that you want to share, and who you want to share them with, using their `display_name`
+1. `config`: Update `shared_files` with your files and folders that you want to share, and who you want to share them with, using their `display_name`
+1. Start Transmitic `root\transmitic.exe`
+1. To download
 
+## How to Use
 
-## Config Setup
+### Download Files from Users
+
+1. Click the `Shared With Me` tab
+1. Click `Refresh` button
+1. Select files to download
+1. Click `Download selected` button
+1. Click `Downloads` tab to see download progress
+
+### Sharing Files with Others
+
+_Warning: Users will see the full, absolute paths of files and folders you share_
+
+1. Set files in `config.json`
+1. Check `server_visibility` in `config.json`
+1. Click `My Sharing` tab
+1. Click `Start Sharing`
