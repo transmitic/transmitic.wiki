@@ -5,7 +5,8 @@
 1. Open terminal and change directory to folder containing Transmitic
 1. *The current working directory is used. (Not the binary path)
 1. Execute `transmitic.exe` once.
-1. It will fail, but create the directory `transmitic_config`
+1. _If you get a DLL error, install https://www.microsoft.com/en-us/download/details.aspx?id=52685_
+1. Transmitic will fail, but create the directory `transmitic_config`
 1. Execute `transmitic.exe generate-keys "NAME_FOR_MY_KEY"`
   1. Change `NAME_FOR_MY_KEY` with your name or any name for your public/private keys
   1. The public key file will be shared with others.
