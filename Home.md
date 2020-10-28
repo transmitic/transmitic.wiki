@@ -45,8 +45,10 @@
 
 ### Sharing Files with Others
 
+#### Warnings & Functionality Notes
+
 - **NEVER connect with users you do not trust**
-_Warning: Users will see the full, absolute paths of files and folders you share_
+- _Warning: Users will see the full, absolute paths of files and folders you share_
 
 1. Set files in `config.json`
 1. Check `server_visibility` in `config.json`
