@@ -1,6 +1,7 @@
 # Warnings
 
-The following sections contain `Warnings & Functionality Notes` parts. Please read these to understand the current limitations.
+- The following sections contain `Warnings & Functionality Notes` parts. Please read these to understand the current limitations.
+- **It is highly recommended to configure a firewall to control access**
 
 # How to Setup
 
@@ -28,6 +29,7 @@ The following sections contain `Warnings & Functionality Notes` parts. Please re
 1. Start Transmitic `root\transmitic.exe`
 1. _Your sharing if off by default_
 1. Stop Transmitic by stopping it on the terminal
+1. **It is highly recommended to configure a firewall to control access**
 
 ## How to Use
 
@@ -57,6 +59,7 @@ The following sections contain `Warnings & Functionality Notes` parts. Please re
 #### Warnings & Functionality Notes
 
 - **NEVER connect with users you do not trust**
+- **It is highly recommended to configure a firewall to control access**
 - _Warning: Users will see the full, absolute paths of files and folders you share_
 
 #### Steps
