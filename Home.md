@@ -41,6 +41,7 @@ The following sections contain `Warnings & Functionality Notes` parts. Please re
 - If the remote user disconnects, your download will continue once they are online again
 - The current file name is saved locally then requested from the remote user once they are back online
 - If you start a download, then the remote user disconnects, then the remote shares a different file (but with the same name), your download will continue from that new file, and you'll have a corrupted file
+- Even if a file has been downloaded, it will still be selectable for downloading, which will overwrite your existing copy
 
 #### Steps
 
@@ -49,8 +50,7 @@ The following sections contain `Warnings & Functionality Notes` parts. Please re
 1. Select files to download
 1. Click `Download selected` button
 1. Click `Downloads` tab to see download progress
-
-
+1. Files are saved in `root\downloads\`
 
 ### Sharing Files with Others
 
@@ -65,6 +65,8 @@ The following sections contain `Warnings & Functionality Notes` parts. Please re
 1. Check `server_visibility` in `config.json`
 1. Click `My Sharing` tab
 1. Click `Start Sharing`
+1. Click `Downloads` tab to see files being downloaded from you
+1. To stop sharing, quit Transmitic
 
 ### Terminal Output
 
