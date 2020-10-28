@@ -27,6 +27,7 @@ The following sections contain `Warnings & Functionality Notes` parts. Please re
 1. _Warning: ^ Users will see the full, absolute paths of files and folders you share_
 1. Start Transmitic `root\transmitic.exe`
 1. _Your sharing if off by default_
+1. Stop Transmitic by stopping it on the terminal
 
 ## How to Use
 
