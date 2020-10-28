@@ -7,10 +7,18 @@
 1. Execute `transmitic.exe` once.
 1. It will fail, but create the directory `transmitic_config`
 1. Execute `transmitic.exe generate-keys "NAME_FOR_MY_KEY"`
-  1. Change `NAME_FOR_MY_KEY` with your name or any name for your public/private keys.
+  1. Change `NAME_FOR_MY_KEY` with your name or any name for your public/private keys
   1. The public key file will be shared with others.
 1. `NAME_FOR_MY_KEY_private_id.id` and `NAME_FOR_MY_KEY_id.id` will be generated
 1. Copy `.id` files into `root\transmitic_config\my_config`
 1. From this repo copy `config_sample.json` to `root\transmitic_config\my_config` and rename it to `config.json`
+1. In `config.json` follow the following `config` steps:
+1. `config`: Update `my_private_id_file_name` to the file name of your private id file
+1. `config`: Update `server_port` to the port you want others to connect to
+1. `config`: Update `server_visibility` to `local` if you only want to use Transmitic on your local network, or `internet` if you want to expose it to the world
+1. Get public id files from other users and copy them into `root\transmitic_config\users_public_ids`
+1. `config`: Update the `trusted_users_public_ids` dictionaries for each user
+1. `config`: Update `shared_files` your files and folders that you want to share, and who you want to share them with, using their `display_name`
+
 
 ## Config Setup
