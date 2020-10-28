@@ -19,6 +19,7 @@
 1. Get public id files from other users and copy them into `root\transmitic_config\users_public_ids`
 1. `config`: Update the `trusted_users_public_ids` dictionaries for each user
 1. `config`: Update `shared_files` with your files and folders that you want to share, and who you want to share them with, using their `display_name`
+1. _Warning: ^ Users will see the full, absolute paths of files and folders you share_
 1. Start Transmitic `root\transmitic.exe`
 1. To download
 
