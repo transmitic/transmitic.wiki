@@ -1,6 +1,6 @@
 # Warnings
 
-The following sections contain `Warnings & Functionality Notes` parts. Please read these to understand the current limitations
+The following sections contain `Warnings & Functionality Notes` parts. Please read these to understand the current limitations.
 
 # How to Setup
 
