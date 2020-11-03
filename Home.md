@@ -78,6 +78,12 @@ To Stop Downloading a file:
 1. Click `Downloads` tab to see files being downloaded from you
 1. To stop sharing, quit Transmitic
 
+To Stop Sharing a file:
+
+1. Stop Transmitic
+1. Edit `root\transmitic_config\config.json` to remove a user from your file
+1. Start Transmitic
+
 ### Terminal Output
 
 - Output will include useful errors if something isn't working
