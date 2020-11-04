@@ -1,4 +1,4 @@
-# Screenshots of possible UI
+# UI Mockup
 
 ![Downloads](https://transmitic.io/ui_mockup/downloads.png)
 
