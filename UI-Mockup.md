@@ -10,6 +10,6 @@
 
 ![My ID](https://transmitic.io/ui_mockup/my_id1.png)
 
-![Settings](https://transmitic.io/ui_mockup/settings1.png)
+![Settings](https://transmitic.io/ui_mockup/settings2.png)
 
 ![Information](https://transmitic.io/ui_mockup/information1.png)
