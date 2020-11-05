@@ -12,4 +12,4 @@
 
 ![Settings](https://transmitic.io/ui_mockup/settings2.png)
 
-![Information](https://transmitic.io/ui_mockup/information1.png)
+![Information](https://transmitic.io/ui_mockup/information2.png)
