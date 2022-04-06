@@ -1,6 +1,5 @@
 # Safety & Warnings
 
-- Transmitic is an in-development alpha and not fully tested yet
 - It is highly recommended to configure a firewall to control access
 - Never share files with people you do not trust
 - Never download files from people you do not trust
