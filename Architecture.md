@@ -1,6 +1,6 @@
 # Threading and Channels
 
-Every incoming user who you upload to get its own thread.  
+Every incoming user you upload to, gets its own thread.  
 Every user you download from, gets its own thread.  
 Channels are used to communicate with the threads.  
 
