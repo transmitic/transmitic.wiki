@@ -22,7 +22,7 @@ This guide uses examples with a server running on Ubuntu and the client running 
 ## Get a cloud VM
 
 Get a VM in the cloud from a provider like [Digital Ocean](https://m.do.co/c/31e424c40b15).  
-The above link is a referral link which will give you $200 in credits, and helps supports Transmitic.
+The above link is a referral link which will give you $200 in credits, and helps support Transmitic.
 
 ## Setup chisel server
 
