@@ -27,7 +27,7 @@ The above link is a referral link which will give you $200 in credits, and helps
 ## Setup chisel server
 
 1. ⚠️ Note: This will use the bandwidth of the cloud VM. Watch out for limits and costs. All Users downloading _from you_ will go through this VM.
-1. Get the IP address of your VM in the cloud. You'll need it in the Setup chisel client section.
+1. Get the IP address of your cloud VM. You'll need it in the Setup chisel client section.
 1. Download [chisel](https://github.com/jpillora/chisel/releases) e.g. `$ wget https://github.com/jpillora/chisel/releases/download/v1.9.1/chisel_1.9.1_linux_amd64.gz`
 1. Extract chisel e.g. `$ gzip -d ./chisel_1.9.1_linux_amd64.gz`
 1. Pick a username and password in order to access chisel.
