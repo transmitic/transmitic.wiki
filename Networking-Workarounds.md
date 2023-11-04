@@ -40,7 +40,7 @@ The above link is a referral link which will give you $200 in credits, and helps
 1. Download chisel https://github.com/jpillora/chisel/releases
 1. Extract chisel.
 1. Transmitic: Get your "My Shared" Port. e.g. 45454
-1. Transmitic: In "My Shared" you must turn On "Ignore Incoming IP". All incoming IPs will appear to Transmitic as your cloud VM IP.
+1. Transmitic: In "My Shared" you must set "Ignore Incoming IP" to On. All incoming IPs will appear to Transmitic as your cloud VM IP.
 1. Transmitic: Turn Sharing on to "Internet".
 1. Start chisel. Here is the command, with a real sample below `$ .\chisel.exe client --auth=myUserName1:myPassword2 $CLOUD_VM_IP:$CHISEL_SERVER_PORT R:$TRANSMITIC_PORT:127.0.0.1:$TRANSMITIC_PORT`
 1. `$ .\chisel.exe client --auth=myUserName1:myPassword2 143.110.232.203:8000 R:45454:127.0.0.1:45454`
