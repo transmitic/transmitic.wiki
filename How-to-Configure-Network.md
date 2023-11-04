@@ -40,12 +40,13 @@ In your browser, login to your router.  One of the following urls should give yo
 1. http://192.168.1.1
 1. http://192.168.50.1
 
-## Find your Device's IP address
+## Find your Device's IP Address
 
 You have your Public IP Address which is for your entire network, but each device on your network also as an IP address that's used within your network.  
 These devices will have an IP address that start with `192.`  
 
 ### Router: Using the Router
+
 Once you're logged into your router there should be a page that shows you all devices connected to your network and their IP address.  Get the IP address of your device.
 
 ### Device: Using local commands
