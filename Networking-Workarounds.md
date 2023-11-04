@@ -17,7 +17,9 @@ However, your users cannot have networking limitations, or else your connection 
 Users would set your IP to be that of your cloud VM, and those incoming connections will be forwarded to Transmitic.  
 Even if you have router or firewall issues, this method will still work.  
 
-## Setup chisel sever
+This guide uses examples with a server running on Ubuntu and the client running on Windows.
+
+## Setup chisel server
 
 1. ⚠️ Note: This will use the bandwidth of the cloud VM. Watch out for limits and costs. All Users downloading _from you_ will go through this VM.
 1. Get the IP address of your VM in the cloud.
@@ -27,3 +29,16 @@ Even if you have router or firewall issues, this method will still work.
 1. Decide on a port for the chisel server e.g. 8000
 1. Start chisel `$ ./chisel_1.9.1_linux_amd64 server --port 8000 --reverse --auth=myUserName1:myPassword2`
 1. chisel is now running and waiting for a client to connect.
+
+## Setup chisel client
+
+1. Download chisel https://github.com/jpillora/chisel/releases
+1. Extract chisel.
+1. Transmitic: Get your "My Shared" Port. e.g. 45454
+1. Transmitic: In "My Shared" you must turn On "Ignore Incoming IP". All incoming IPs will appear to Transmitic as your cloud VM IP.
+1. Transmitic: Turn Sharing on to "Internet".
+1. Start chisel. Here is the command with a real sample below `$ .\chisel.exe client --auth=myUserName1:myPassword2 $CLOUD_VM_IP:$CHISEL_SERVER_PORT R:$TRANSMITIC_PORT:127.0.0.1:$TRANSMITIC_PORT`
+1. `$ .\chisel.exe client --auth=myUserName1:myPassword2 143.110.232.203:8000 R:45454:127.0.0.1:45454`
+1. Chisel is now connected and the traffic is forwarded to Transmitic.
+1. The IP you give to Users should be your Cloud VM IP and Chisel Server Port.
+1. Note: If you want to download from users, they also need to turn on "Ignore Incoming IP". This is because they connect to your cloud server, but when you connect to them, it's from your actual IP.
