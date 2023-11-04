@@ -1,6 +1,6 @@
 # About
 
-This page will help you configure your network so that user's can connect to you.  
+This page will help you configure your network so that users can connect to you.  
 This might seem overwhelming, but it's not, don't worry.  
 
 # Before Getting Started: Blockers
