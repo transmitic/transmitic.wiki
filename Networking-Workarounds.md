@@ -14,9 +14,7 @@ However, your users cannot have networking limitations, or else your connection 
 ## About
 
 [chisel](https://github.com/jpillora/chisel) is a tool that can deployed a cloud VM to create a reverse proxy and tunnel incoming connections to your device.  
-
 Users would set your IP to be that of your cloud VM, and those incoming connections will be forwarded to Transmitic.  
-
 Even if you have router or firewall issues, this method will still work.  
 
 ## Setup chisel sever
