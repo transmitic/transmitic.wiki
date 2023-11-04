@@ -19,6 +19,10 @@ Even if you have router or firewall issues, this method will still work.
 
 This guide uses examples with a server running on Ubuntu and the client running on Windows.
 
+## Get a cloud VM
+
+Get a VM in the cloud from a provider like [Digital Ocean](https://www.digitalocean.com/)
+
 ## Setup chisel server
 
 1. ⚠️ Note: This will use the bandwidth of the cloud VM. Watch out for limits and costs. All Users downloading _from you_ will go through this VM.
