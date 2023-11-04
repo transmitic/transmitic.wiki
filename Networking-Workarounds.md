@@ -15,7 +15,7 @@ However, your users cannot have networking limitations either, or else your conn
 
 [chisel](https://github.com/jpillora/chisel) is a tool that can deployed a cloud VM to create a reverse proxy and tunnel incoming connections to your device.  
 Users would set your IP to be that of your cloud VM, and those incoming connections will be forwarded to Transmitic.  
-Even if you have router or firewall issues, this method will still work.  
+Even if you unable to configure your router, this method should still work.  
 
 This guide uses examples with a server running on Ubuntu and the client running on Windows.
 
