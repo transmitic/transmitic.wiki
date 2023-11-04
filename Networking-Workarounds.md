@@ -4,9 +4,24 @@ Workarounds for users that are unable to configure their network.
 
 # Transmitic: Reverse Connection
 
-Transmitic has a built in feature called "Reverse Connection".
-When turned On, instead of users connecting _to you_. You connect _to them_ periodically.
-However, your users cannot have networking limitations, or else your connection to them will not work.
-"Reverse Connection" can be enabled in the "My Shared" tab.
+Transmitic has a built in feature called "Reverse Connection".  
+When turned On, instead of users connecting _to you_. You connect _to them_ periodically.  
+However, your users cannot have networking limitations, or else your connection to them will not work.  
+"Reverse Connection" can be enabled in the "My Shared" tab.  
 
 # chisel: Use a cloud VM to tunnel incoming connections
+
+[chisel](https://github.com/jpillora/chisel) is a tool that can deployed a cloud VM to create a reverse proxy and tunnel incoming connections to your device.  
+Users would set your IP to be that of your cloud VM, and those incoming connections will be forwarded to Transmitic.  
+Even if you have router or firewall issues, this method will still work.  
+
+## Setup chisel sever
+
+1. ⚠️ Note: This will use the bandwidth of the cloud VM. Watch out for limits and costs. All Users downloading _from you_ will go through this VM.
+1. Get the IP address of your VM in the cloud.
+1. Download [chisel](https://github.com/jpillora/chisel/releases) e.g. `$ wget https://github.com/jpillora/chisel/releases/download/v1.9.1/chisel_1.9.1_linux_amd64.gz`
+1. Extract chisel e.g. `$ gzip -d ./chisel_1.9.1_linux_amd64.gz`
+1. Pick a username and password in order to access chisel.
+1. Decide on a port for the chisel server e.g. 8000
+1. Start chisel `$ ./chisel_1.9.1_linux_amd64 server --port 8000 --reverse --auth=myUserName1:myPassword2`
+1. chisel is now running and waiting for a client to connect.
