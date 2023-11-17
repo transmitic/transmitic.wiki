@@ -44,6 +44,6 @@ The above link is a referral link which will give you $200 in credits, and helps
 1. Transmitic: Turn Sharing on to "Internet".
 1. Start chisel. Here is the command, with a real sample below `$ .\chisel.exe client --auth=myUserName1:myPassword2 $CLOUD_VM_IP:$CHISEL_SERVER_PORT R:$TRANSMITIC_PORT:127.0.0.1:$TRANSMITIC_PORT`
 1. `$ .\chisel.exe client --auth=myUserName1:myPassword2 143.110.232.203:8000 R:45454:127.0.0.1:45454`
-1. chisel is now connected and the traffic is forwarded to Transmitic.
+1. chisel is now connected to the chisel server, and the traffic is forwarded to Transmitic.
 1. The IP you give to Users should be your cloud VM IP and chisel server port e.g. 8000
 1. Note: If you want to download from users, they also need to set "Ignore Incoming IP" to On. This is because they connect to your cloud server IP, but when you connect to them, it's from your actual IP.
